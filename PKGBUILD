@@ -1,13 +1,17 @@
 # Maintainer: Bill Sideris <bill88t@bredos.org>
 
-pkgname="bredos-zram-defaults"
-pkgver=1.1
+pkgname="beryllium-zram-defaults"
+pkgver=1.2
 pkgrel=1
 arch=('any')
-pkgdesc="BredOS Zram configuration defaults"
-url="https://bredos.org/"
+pkgdesc="Beryllium Zram configuration defaults"
+url="https://beryllium.gr/"
 license=('MIT')
 depends=('zram-generator')
+makedepends=()
+replaces=('bredos-zram-defaults')
+conflicts=('bredos-zram-defaults')
+provides=('bredos-zram-defaults')
 backup=("etc/sysctl.d/swappiness.conf"
         "etc/systemd/zram-generator.conf")
 source=("swappiness.conf"
