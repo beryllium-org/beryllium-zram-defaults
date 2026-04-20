@@ -1,2 +1,2 @@
-# Bred-zram-defaults
-Zram default files for BredOS
+# Beryllium-zram-defaults
+Zram default files for Beryllium OS
